@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Master Thatch | Thatch Roofing and Harvey Tiles</title>
+  <meta name="description" content="Master Thatch, owned by Amos Gwazela. New thatch roofs and thatch to Harvey tile conversions. Call 076 189 5688 or 082 543 7957.">
+  <link rel="icon" href="favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="#home"><img src="favicon.png" alt="" width="44" height="44">Master Thatch</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu">
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#process">How it works</a>
+      <a href="#quote">Get a quote</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="wrap hero-grid">
+        <div>
+          <h1>Thatch roofs, built by hand. Or changed to Harvey tiles.</h1>
+          <p>Master Thatch builds new thatch roofs and converts existing thatch roofs to Harvey tiles.</p>
+          <div class="actions">
+            <a class="btn gold" href="tel:+27761895688">Call 076 189 5688</a>
+            <a class="btn line" href="#quote">Ask for a quote</a>
+          </div>
+        </div>
+        <img class="logo" src="logo.png" alt="Master Thatch logo showing a thatched lapa in the bush">
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="wrap">
+        <h2>What we do</h2>
+        <div class="cards">
+          <article>
+            <h3>Thatch roofing</h3>
+            <p>New thatch roofs for homes, lapas and other buildings.</p>
+            <a href="#quote" data-service="New thatch roof">Ask about a thatch roof</a>
+          </article>
+          <article>
+            <h3>Thatch to Harvey tiles</h3>
+            <p>We take your existing thatch roof and replace it with a Harvey tile roof.</p>
+            <a href="#quote" data-service="Thatch to Harvey tiles">Ask about a conversion</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="dark">
+      <div class="wrap narrow">
+        <h2>Meet the owner</h2>
+        <p class="name">Amos Gwazela</p>
+        <p>Amos is the owner of Master Thatch. Speak to us about the roof you want to build or change.</p>
+      </div>
+    </section>
+
+    <section id="process">
+      <div class="wrap">
+        <h2>How it works</h2>
+        <ol class="steps">
+          <li><strong>Contact us</strong><span>Call or send a WhatsApp message and tell us about your roof.</span></li>
+          <li><strong>We look at the job</strong><span>We arrange to see the site and measure.</span></li>
+          <li><strong>You get a quote</strong><span>We explain the work and the price.</span></li>
+          <li><strong>We do the work</strong><span>We start on the date we agree with you.</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="quote" class="dark">
+      <div class="wrap narrow">
+        <h2>Get a quote</h2>
+        <p>Fill this in and it opens WhatsApp with your message ready to send.</p>
+        <form id="quoteForm">
+          <label for="name">Your name</label>
+          <input id="name" name="name" autocomplete="name" required>
+          <label for="area">Town or area</label>
+          <input id="area" name="area" required>
+          <label for="service">Service</label>
+          <select id="service" name="service">
+            <option>New thatch roof</option>
+            <option>Thatch to Harvey tiles</option>
+            <option>Something else</option>
+          </select>
+          <label for="details">About the job</label>
+          <textarea id="details" name="details" rows="4" placeholder="Building type, roof size, anything we should know"></textarea>
+          <button class="btn gold" type="submit">Send on WhatsApp</button>
+        </form>
+        <p class="phones">Or call <a href="tel:+27761895688">076 189 5688</a> or <a href="tel:+27825437957">082 543 7957</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year">2026</span> Master Thatch. Owner: Amos Gwazela.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
